@@ -1,0 +1,17 @@
+{
+  "@@locale": "pl",
+  "linkLabel": "Link do przepisu",
+  "makeList": "Zrób listę zakupów",
+  "errorBadUrl": "To nie wygląda na link.",
+  "errorNetwork": "Nie udało się wczytać strony. Sprawdź link i połączenie.",
+  "errorNoRecipe": "Nie znaleziono przepisu na tej stronie.",
+  "people": "Liczba osób",
+  "multiplier": "Mnożnik przepisu",
+  "perPerson": "{unit} na osobę",
+  "recipeMakes": "Z przepisu wychodzi: {amount}",
+  "greengrocer": "Warzywniak",
+  "butcher": "Mięsny i rybny",
+  "bakery": "Piekarnia",
+  "supermarket": "Supermarket",
+  "pantry": "Sprawdź w domu"
+}

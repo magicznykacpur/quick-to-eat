@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "linkLabel": "Recipe link",
+  "makeList": "Make shopping list",
+  "errorBadUrl": "That doesn't look like a web link.",
+  "errorNetwork": "Couldn't load the page. Check the link and your connection.",
+  "errorNoRecipe": "No recipe found on that page.",
+  "people": "People",
+  "multiplier": "Recipe multiplier",
+  "perPerson": "{unit} per person",
+  "@perPerson": { "placeholders": { "unit": { "type": "String" } } },
+  "recipeMakes": "The recipe makes {amount}",
+  "@recipeMakes": { "placeholders": { "amount": { "type": "String" } } },
+  "greengrocer": "Greengrocer",
+  "butcher": "Butcher and fish",
+  "bakery": "Bakery",
+  "supermarket": "Supermarket",
+  "pantry": "Check at home"
+}

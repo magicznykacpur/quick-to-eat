@@ -44,6 +44,9 @@ Flow: URL → `RecipeFetcher` → `extractRecipe` → `Recipe` → `buildShoppin
 
 ## Conventions
 
+- Commit messages look like `feat: ...`, with no co-author or AI attribution lines. Commit and push
+  only when the owner asks.
+- The GitHub repo is public: keep personal data and copied recipe pages out of it.
 - Parser and section changes need a test case with the real ingredient line that motivated them.
 - UI strings go in both `.arb` files.
 - Colours live in `lib/ui/theme.dart`: beige background, vivid green, tomato accent.

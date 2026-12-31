@@ -35,11 +35,30 @@ Android and iOS. Simple design: green and beige, vibrant.
 4. UI in Polish, English, or follow the phone (current)?
 5. Just for you and friends, or published to the stores?
 
-## Next ideas
+## Roadmap (suggested order)
 
-- Save recipes and lists, including ticked items.
-- "Share to quick-to-eat" from the browser.
-- Move an item to another shop and remember it.
+1. Save recipes and lists, including ticked items. Today, going back loses everything.
+2. One list from several recipes, so there is a single trip per shop.
+3. "Share to quick-to-eat" from the browser.
+4. Move an item to another shop and remember it.
+
+Hold accounts, sync and AI features until the app has been used for a few real shops.
+
+## Tasks for a remote agent
+
+These can be checked with `flutter test`, without a phone or simulator. Take them in order.
+
+1. **Other recipe sites.** Try 5-10 popular Polish sites, fix what breaks, and add a test with a
+   hand-written fixture for each fix. Needs internet access. Results may change the roadmap.
+2. **Merge Polish word forms.** "masło" and "masła" are currently two separate items.
+3. **Round to what you can buy**, e.g. 1 onion instead of "0,5 sztuki".
+4. **Saving:** storage, a recipe history screen and tests.
+5. **Combine recipes** (after 2 and 4).
+
+Share-from-browser and visual work are better done on the owner's Mac, where the app can be seen.
+
+## Smaller ideas
+
 - Copy or send the list.
 - App icon and splash screen.
-- Shopping amounts: "0,5 sztuki" of onion should probably round up to whole items.
+- Bump `actions/checkout` in CI (v4 triggers a Node 20 deprecation warning).
